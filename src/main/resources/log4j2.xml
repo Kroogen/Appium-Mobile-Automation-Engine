@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<configuration status="WARN">
+    <Properties>
+        <Property name="pattern">%d{HH:mm:ss.SSS} %-5level %logger{36} - %msg%n</Property>
+    </Properties>
+
+    <appenders>
+        <Routing name="GeneralRoutingAppender">
+            <Routes pattern="$${ctx:testName}">
+                <Route>
+                    <File name="generalLogs-${ctx:testName}"
+                          fileName="src/test/resources/logs/${ctx:testName}-general.log"
+                          append="false">
+                        <PatternLayout pattern="${pattern}"/>
+                    </File>
+                </Route>
+            </Routes>
+        </Routing>
+
+        <Routing name="ErrorRoutingAppender">
+            <Routes pattern="$${ctx:testName}">
+                <Route>
+                    <File name="errorLogs-${ctx:testName}"
+                          fileName="src/test/resources/logs/${ctx:testName}-error.log"
+                          append="false">
+                        <PatternLayout pattern="${pattern}"/>
+                    </File>
+                </Route>
+            </Routes>
+        </Routing>
+    </appenders>
+
+    <loggers>
+        <root level="info">
+
+            <appender-ref ref="GeneralRoutingAppender" level="info"/>
+            <appender-ref ref="ErrorRoutingAppender" level="error"/>
+        </root>
+    </loggers>
+</configuration>
