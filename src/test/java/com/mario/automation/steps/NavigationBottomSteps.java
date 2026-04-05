@@ -7,7 +7,7 @@ import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
 
-public class LoginSteps {
+public class NavigationBottomSteps {
 
     private final NavigationBottomPage navigationBottomPage = new NavigationBottomPage();
     private final MainPage mainPage = new MainPage();
