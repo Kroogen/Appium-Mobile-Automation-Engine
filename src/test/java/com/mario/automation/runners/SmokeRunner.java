@@ -14,7 +14,7 @@ import org.testng.annotations.BeforeSuite;
         tags = "@Smoke"
 )
 
-public class TestRunner extends AbstractTestNGCucumberTests {
+public class SmokeRunner extends AbstractTestNGCucumberTests {
 
     @BeforeSuite
     public void beforeSuite() {

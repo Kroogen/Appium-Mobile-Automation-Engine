@@ -4,7 +4,7 @@
 
     <test name="Navigation Smoke Tests">
         <classes>
-            <class name="com.mario.automation.runners.TestRunner"/>
+            <class name="com.mario.automation.runners.SmokeRunner"/>
         </classes>
     </test>
 

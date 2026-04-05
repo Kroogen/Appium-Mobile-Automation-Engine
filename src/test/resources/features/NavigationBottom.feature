@@ -1,8 +1,8 @@
-Feature: App Navigation
-  As a user, I want to navigate through the main menu to ensure all core screens are accessible
+Feature: Bottom Menu App Navigation
+  As a user, I want to navigate through the bottom menu to ensure all core screens are accessible
 
   @Smoke
-  Scenario Outline: Verify navigation to main menu options
+  Scenario Outline: Verify navigation to bottom menu options
     Given the user is on the "Home" screen
     When the user selects the "<menu_option>" button from the navigation bar
     Then the "<expected_element>" should be displayed

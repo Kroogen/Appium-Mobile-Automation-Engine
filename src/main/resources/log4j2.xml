@@ -29,11 +29,15 @@
                 </Route>
             </Routes>
         </Routing>
+
+        <File name="GlobalSuiteLog" fileName="src/test/resources/logs/execution_suite.log" append="false">
+            <PatternLayout pattern="${pattern}"/>
+        </File>
     </appenders>
 
     <loggers>
         <root level="info">
-
+            <appender-ref ref="GlobalSuiteLog"/>
             <appender-ref ref="GeneralRoutingAppender" level="info"/>
             <appender-ref ref="ErrorRoutingAppender" level="error"/>
         </root>
